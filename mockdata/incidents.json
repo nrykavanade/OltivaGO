@@ -1,0 +1,704 @@
+{
+  "incidents": [
+    {
+      "incidentId": "INC1001",
+      "trainId": "TR359",
+      "description": "Battery issue",
+      "status": "resolved",
+      "date": "2025-06-23"
+    },
+    {
+      "incidentId": "INC1002",
+      "trainId": "TR149",
+      "description": "Power outage",
+      "status": "in_progress",
+      "date": "2025-06-18"
+    },
+    {
+      "incidentId": "INC1003",
+      "trainId": "TR286",
+      "description": "Headlight broken",
+      "status": "in_progress",
+      "date": "2025-06-13"
+    },
+    {
+      "incidentId": "INC1004",
+      "trainId": "TR912",
+      "description": "Suspension noise",
+      "status": "resolved",
+      "date": "2025-06-13"
+    },
+    {
+      "incidentId": "INC1005",
+      "trainId": "TR348",
+      "description": "Door malfunction",
+      "status": "open",
+      "date": "2025-06-24"
+    },
+    {
+      "incidentId": "INC1006",
+      "trainId": "TR373",
+      "description": "Battery issue",
+      "status": "in_progress",
+      "date": "2025-06-11"
+    },
+    {
+      "incidentId": "INC1007",
+      "trainId": "TR461",
+      "description": "AC not working",
+      "status": "open",
+      "date": "2025-06-20"
+    },
+    {
+      "incidentId": "INC1008",
+      "trainId": "TR184",
+      "description": "Brake failure",
+      "status": "resolved",
+      "date": "2025-06-10"
+    },
+    {
+      "incidentId": "INC1009",
+      "trainId": "TR446",
+      "description": "Engine overheating",
+      "status": "resolved",
+      "date": "2025-06-16"
+    },
+    {
+      "incidentId": "INC1010",
+      "trainId": "TR394",
+      "description": "Oil leakage",
+      "status": "resolved",
+      "date": "2025-06-24"
+    },
+    {
+      "incidentId": "INC1011",
+      "trainId": "TR285",
+      "description": "AC not working",
+      "status": "resolved",
+      "date": "2025-06-04"
+    },
+    {
+      "incidentId": "INC1012",
+      "trainId": "TR275",
+      "description": "Headlight broken",
+      "status": "open",
+      "date": "2025-06-08"
+    },
+    {
+      "incidentId": "INC1013",
+      "trainId": "TR774",
+      "description": "Power outage",
+      "status": "in_progress",
+      "date": "2025-06-09"
+    },
+    {
+      "incidentId": "INC1014",
+      "trainId": "TR811",
+      "description": "Door malfunction",
+      "status": "open",
+      "date": "2025-06-11"
+    },
+    {
+      "incidentId": "INC1015",
+      "trainId": "TR332",
+      "description": "AC not working",
+      "status": "resolved",
+      "date": "2025-06-24"
+    },
+    {
+      "incidentId": "INC1016",
+      "trainId": "TR213",
+      "description": "Signal fault",
+      "status": "resolved",
+      "date": "2025-06-23"
+    },
+    {
+      "incidentId": "INC1017",
+      "trainId": "TR503",
+      "description": "Engine overheating",
+      "status": "open",
+      "date": "2025-06-24"
+    },
+    {
+      "incidentId": "INC1018",
+      "trainId": "TR772",
+      "description": "Suspension noise",
+      "status": "open",
+      "date": "2025-06-27"
+    },
+    {
+      "incidentId": "INC1019",
+      "trainId": "TR979",
+      "description": "Headlight broken",
+      "status": "resolved",
+      "date": "2025-06-09"
+    },
+    {
+      "incidentId": "INC1020",
+      "trainId": "TR209",
+      "description": "Power outage",
+      "status": "open",
+      "date": "2025-06-05"
+    },
+    {
+      "incidentId": "INC1021",
+      "trainId": "TR195",
+      "description": "Brake failure",
+      "status": "resolved",
+      "date": "2025-06-28"
+    },
+    {
+      "incidentId": "INC1022",
+      "trainId": "TR538",
+      "description": "Battery issue",
+      "status": "in_progress",
+      "date": "2025-06-21"
+    },
+    {
+      "incidentId": "INC1023",
+      "trainId": "TR172",
+      "description": "Power outage",
+      "status": "in_progress",
+      "date": "2025-06-07"
+    },
+    {
+      "incidentId": "INC1024",
+      "trainId": "TR311",
+      "description": "Signal fault",
+      "status": "in_progress",
+      "date": "2025-06-03"
+    },
+    {
+      "incidentId": "INC1025",
+      "trainId": "TR836",
+      "description": "Suspension noise",
+      "status": "in_progress",
+      "date": "2025-06-17"
+    },
+    {
+      "incidentId": "INC1026",
+      "trainId": "TR480",
+      "description": "Engine overheating",
+      "status": "resolved",
+      "date": "2025-06-08"
+    },
+    {
+      "incidentId": "INC1027",
+      "trainId": "TR981",
+      "description": "Engine overheating",
+      "status": "open",
+      "date": "2025-06-30"
+    },
+    {
+      "incidentId": "INC1028",
+      "trainId": "TR228",
+      "description": "AC not working",
+      "status": "open",
+      "date": "2025-06-11"
+    },
+    {
+      "incidentId": "INC1029",
+      "trainId": "TR810",
+      "description": "Power outage",
+      "status": "resolved",
+      "date": "2025-06-27"
+    },
+    {
+      "incidentId": "INC1030",
+      "trainId": "TR218",
+      "description": "AC not working",
+      "status": "resolved",
+      "date": "2025-06-23"
+    },
+    {
+      "incidentId": "INC1031",
+      "trainId": "TR837",
+      "description": "Power outage",
+      "status": "resolved",
+      "date": "2025-06-26"
+    },
+    {
+      "incidentId": "INC1032",
+      "trainId": "TR570",
+      "description": "Power outage",
+      "status": "open",
+      "date": "2025-06-26"
+    },
+    {
+      "incidentId": "INC1033",
+      "trainId": "TR236",
+      "description": "Power outage",
+      "status": "in_progress",
+      "date": "2025-06-19"
+    },
+    {
+      "incidentId": "INC1034",
+      "trainId": "TR978",
+      "description": "Brake failure",
+      "status": "open",
+      "date": "2025-06-27"
+    },
+    {
+      "incidentId": "INC1035",
+      "trainId": "TR963",
+      "description": "Headlight broken",
+      "status": "open",
+      "date": "2025-06-07"
+    },
+    {
+      "incidentId": "INC1036",
+      "trainId": "TR841",
+      "description": "Door malfunction",
+      "status": "in_progress",
+      "date": "2025-06-22"
+    },
+    {
+      "incidentId": "INC1037",
+      "trainId": "TR746",
+      "description": "Power outage",
+      "status": "resolved",
+      "date": "2025-06-09"
+    },
+    {
+      "incidentId": "INC1038",
+      "trainId": "TR760",
+      "description": "Door malfunction",
+      "status": "open",
+      "date": "2025-06-09"
+    },
+    {
+      "incidentId": "INC1039",
+      "trainId": "TR505",
+      "description": "Power outage",
+      "status": "resolved",
+      "date": "2025-06-25"
+    },
+    {
+      "incidentId": "INC1040",
+      "trainId": "TR546",
+      "description": "Headlight broken",
+      "status": "resolved",
+      "date": "2025-06-14"
+    },
+    {
+      "incidentId": "INC1041",
+      "trainId": "TR485",
+      "description": "Headlight broken",
+      "status": "open",
+      "date": "2025-06-16"
+    },
+    {
+      "incidentId": "INC1042",
+      "trainId": "TR197",
+      "description": "Headlight broken",
+      "status": "open",
+      "date": "2025-06-09"
+    },
+    {
+      "incidentId": "INC1043",
+      "trainId": "TR520",
+      "description": "Oil leakage",
+      "status": "open",
+      "date": "2025-06-30"
+    },
+    {
+      "incidentId": "INC1044",
+      "trainId": "TR891",
+      "description": "Suspension noise",
+      "status": "in_progress",
+      "date": "2025-06-29"
+    },
+    {
+      "incidentId": "INC1045",
+      "trainId": "TR452",
+      "description": "Signal fault",
+      "status": "in_progress",
+      "date": "2025-06-13"
+    },
+    {
+      "incidentId": "INC1046",
+      "trainId": "TR491",
+      "description": "Door malfunction",
+      "status": "open",
+      "date": "2025-06-18"
+    },
+    {
+      "incidentId": "INC1047",
+      "trainId": "TR877",
+      "description": "Door malfunction",
+      "status": "resolved",
+      "date": "2025-06-08"
+    },
+    {
+      "incidentId": "INC1048",
+      "trainId": "TR332",
+      "description": "Suspension noise",
+      "status": "resolved",
+      "date": "2025-06-16"
+    },
+    {
+      "incidentId": "INC1049",
+      "trainId": "TR264",
+      "description": "Battery issue",
+      "status": "in_progress",
+      "date": "2025-06-14"
+    },
+    {
+      "incidentId": "INC1050",
+      "trainId": "TR297",
+      "description": "Headlight broken",
+      "status": "in_progress",
+      "date": "2025-06-25"
+    },
+    {
+      "incidentId": "INC1051",
+      "trainId": "TR749",
+      "description": "Battery issue",
+      "status": "open",
+      "date": "2025-06-03"
+    },
+    {
+      "incidentId": "INC1052",
+      "trainId": "TR629",
+      "description": "Power outage",
+      "status": "open",
+      "date": "2025-06-28"
+    },
+    {
+      "incidentId": "INC1053",
+      "trainId": "TR405",
+      "description": "Brake failure",
+      "status": "in_progress",
+      "date": "2025-06-05"
+    },
+    {
+      "incidentId": "INC1054",
+      "trainId": "TR679",
+      "description": "Headlight broken",
+      "status": "open",
+      "date": "2025-06-08"
+    },
+    {
+      "incidentId": "INC1055",
+      "trainId": "TR424",
+      "description": "Brake failure",
+      "status": "open",
+      "date": "2025-06-02"
+    },
+    {
+      "incidentId": "INC1056",
+      "trainId": "TR907",
+      "description": "Oil leakage",
+      "status": "in_progress",
+      "date": "2025-06-18"
+    },
+    {
+      "incidentId": "INC1057",
+      "trainId": "TR698",
+      "description": "Engine overheating",
+      "status": "open",
+      "date": "2025-06-27"
+    },
+    {
+      "incidentId": "INC1058",
+      "trainId": "TR540",
+      "description": "Engine overheating",
+      "status": "resolved",
+      "date": "2025-06-07"
+    },
+    {
+      "incidentId": "INC1059",
+      "trainId": "TR634",
+      "description": "Door malfunction",
+      "status": "in_progress",
+      "date": "2025-06-02"
+    },
+    {
+      "incidentId": "INC1060",
+      "trainId": "TR738",
+      "description": "Brake failure",
+      "status": "open",
+      "date": "2025-07-01"
+    },
+    {
+      "incidentId": "INC1061",
+      "trainId": "TR327",
+      "description": "Suspension noise",
+      "status": "in_progress",
+      "date": "2025-06-20"
+    },
+    {
+      "incidentId": "INC1062",
+      "trainId": "TR499",
+      "description": "Battery issue",
+      "status": "in_progress",
+      "date": "2025-06-03"
+    },
+    {
+      "incidentId": "INC1063",
+      "trainId": "TR192",
+      "description": "Signal fault",
+      "status": "open",
+      "date": "2025-06-22"
+    },
+    {
+      "incidentId": "INC1064",
+      "trainId": "TR239",
+      "description": "Oil leakage",
+      "status": "open",
+      "date": "2025-06-17"
+    },
+    {
+      "incidentId": "INC1065",
+      "trainId": "TR553",
+      "description": "Signal fault",
+      "status": "open",
+      "date": "2025-06-09"
+    },
+    {
+      "incidentId": "INC1066",
+      "trainId": "TR961",
+      "description": "AC not working",
+      "status": "resolved",
+      "date": "2025-06-17"
+    },
+    {
+      "incidentId": "INC1067",
+      "trainId": "TR779",
+      "description": "Headlight broken",
+      "status": "resolved",
+      "date": "2025-06-06"
+    },
+    {
+      "incidentId": "INC1068",
+      "trainId": "TR272",
+      "description": "Suspension noise",
+      "status": "open",
+      "date": "2025-06-25"
+    },
+    {
+      "incidentId": "INC1069",
+      "trainId": "TR181",
+      "description": "Signal fault",
+      "status": "in_progress",
+      "date": "2025-06-02"
+    },
+    {
+      "incidentId": "INC1070",
+      "trainId": "TR810",
+      "description": "Engine overheating",
+      "status": "resolved",
+      "date": "2025-06-04"
+    },
+    {
+      "incidentId": "INC1071",
+      "trainId": "TR718",
+      "description": "Engine overheating",
+      "status": "resolved",
+      "date": "2025-06-04"
+    },
+    {
+      "incidentId": "INC1072",
+      "trainId": "TR558",
+      "description": "Suspension noise",
+      "status": "open",
+      "date": "2025-06-11"
+    },
+    {
+      "incidentId": "INC1073",
+      "trainId": "TR118",
+      "description": "AC not working",
+      "status": "in_progress",
+      "date": "2025-06-12"
+    },
+    {
+      "incidentId": "INC1074",
+      "trainId": "TR181",
+      "description": "Engine overheating",
+      "status": "resolved",
+      "date": "2025-06-17"
+    },
+    {
+      "incidentId": "INC1075",
+      "trainId": "TR543",
+      "description": "Suspension noise",
+      "status": "open",
+      "date": "2025-06-26"
+    },
+    {
+      "incidentId": "INC1076",
+      "trainId": "TR685",
+      "description": "Engine overheating",
+      "status": "resolved",
+      "date": "2025-06-19"
+    },
+    {
+      "incidentId": "INC1077",
+      "trainId": "TR301",
+      "description": "Headlight broken",
+      "status": "resolved",
+      "date": "2025-06-12"
+    },
+    {
+      "incidentId": "INC1078",
+      "trainId": "TR972",
+      "description": "AC not working",
+      "status": "in_progress",
+      "date": "2025-06-02"
+    },
+    {
+      "incidentId": "INC1079",
+      "trainId": "TR678",
+      "description": "Brake failure",
+      "status": "resolved",
+      "date": "2025-06-26"
+    },
+    {
+      "incidentId": "INC1080",
+      "trainId": "TR845",
+      "description": "AC not working",
+      "status": "in_progress",
+      "date": "2025-06-21"
+    },
+    {
+      "incidentId": "INC1081",
+      "trainId": "TR239",
+      "description": "Door malfunction",
+      "status": "resolved",
+      "date": "2025-06-18"
+    },
+    {
+      "incidentId": "INC1082",
+      "trainId": "TR665",
+      "description": "Signal fault",
+      "status": "resolved",
+      "date": "2025-06-09"
+    },
+    {
+      "incidentId": "INC1083",
+      "trainId": "TR574",
+      "description": "Signal fault",
+      "status": "resolved",
+      "date": "2025-06-25"
+    },
+    {
+      "incidentId": "INC1084",
+      "trainId": "TR778",
+      "description": "Signal fault",
+      "status": "resolved",
+      "date": "2025-06-30"
+    },
+    {
+      "incidentId": "INC1085",
+      "trainId": "TR959",
+      "description": "Suspension noise",
+      "status": "resolved",
+      "date": "2025-06-12"
+    },
+    {
+      "incidentId": "INC1086",
+      "trainId": "TR452",
+      "description": "Suspension noise",
+      "status": "resolved",
+      "date": "2025-06-19"
+    },
+    {
+      "incidentId": "INC1087",
+      "trainId": "TR694",
+      "description": "Suspension noise",
+      "status": "open",
+      "date": "2025-06-15"
+    },
+    {
+      "incidentId": "INC1088",
+      "trainId": "TR141",
+      "description": "Suspension noise",
+      "status": "open",
+      "date": "2025-06-24"
+    },
+    {
+      "incidentId": "INC1089",
+      "trainId": "TR914",
+      "description": "Suspension noise",
+      "status": "in_progress",
+      "date": "2025-06-08"
+    },
+    {
+      "incidentId": "INC1090",
+      "trainId": "TR446",
+      "description": "Door malfunction",
+      "status": "resolved",
+      "date": "2025-06-10"
+    },
+    {
+      "incidentId": "INC1091",
+      "trainId": "TR587",
+      "description": "Power outage",
+      "status": "in_progress",
+      "date": "2025-06-09"
+    },
+    {
+      "incidentId": "INC1092",
+      "trainId": "TR540",
+      "description": "Engine overheating",
+      "status": "open",
+      "date": "2025-06-12"
+    },
+    {
+      "incidentId": "INC1093",
+      "trainId": "TR948",
+      "description": "Power outage",
+      "status": "resolved",
+      "date": "2025-06-25"
+    },
+    {
+      "incidentId": "INC1094",
+      "trainId": "TR838",
+      "description": "Engine overheating",
+      "status": "in_progress",
+      "date": "2025-06-18"
+    },
+    {
+      "incidentId": "INC1095",
+      "trainId": "TR496",
+      "description": "Engine overheating",
+      "status": "resolved",
+      "date": "2025-06-16"
+    },
+    {
+      "incidentId": "INC1096",
+      "trainId": "TR707",
+      "description": "Battery issue",
+      "status": "in_progress",
+      "date": "2025-06-05"
+    },
+    {
+      "incidentId": "INC1097",
+      "trainId": "TR643",
+      "description": "Power outage",
+      "status": "resolved",
+      "date": "2025-06-13"
+    },
+    {
+      "incidentId": "INC1098",
+      "trainId": "TR506",
+      "description": "Signal fault",
+      "status": "in_progress",
+      "date": "2025-06-06"
+    },
+    {
+      "incidentId": "INC1099",
+      "trainId": "TR315",
+      "description": "Suspension noise",
+      "status": "resolved",
+      "date": "2025-06-08"
+    },
+    {
+      "incidentId": "INC1100",
+      "trainId": "TR717",
+      "description": "Signal fault",
+      "status": "open",
+      "date": "2025-06-08"
+    }
+  ]
+}

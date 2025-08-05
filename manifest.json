@@ -1,0 +1,25 @@
+{
+  "sap.app": {
+    "id": "train.maintenance",
+    "type": "application",
+    "title": "Train Maintenance Incident Review"
+  },
+  "sap.ui5": {
+    "rootView": {
+      "viewName": "train.maintenance.view.Main",
+      "type": "XML",
+      "async": true,
+      "id": "mainView"
+    },
+    "dependencies": {
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    }
+  }
+}
